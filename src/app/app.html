@@ -1,11 +1,14 @@
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-<!-- * * * * * * * * * * * The content below * * * * * * * * * * * -->
-<!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * -->
-<!-- * * * * * * * * * * and can be replaced.  * * * * * * * * * * -->
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-<!-- * * * * * * * * * Delete the template below * * * * * * * * * -->
-<!-- * * * * * * * to get started with your project! * * * * * * * -->
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<header>
+  <nav>
+    <a routerLink="/articles">Artículos</a> |
+    <a routerLink="/login">Login</a> |
+    <a routerLink="/register">Registro</a> |
+    <a routerLink="/admin">Admin</a>
+  </nav>
+</header>
+<main>
+  <router-outlet></router-outlet>
+</main>
 
 <style>
   :host {
